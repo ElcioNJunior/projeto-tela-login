@@ -1,0 +1,13 @@
+@media screen and (min-width: 768px) {
+  body {
+    min-height: 100vh;
+    min-width: 100vw;
+    background-image: url("../public/monteFuji.jpg") !important;
+  }
+  .section-class {
+    padding: 50px 30px 50px 30px;
+  }
+  input::placeholder {
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.237);
+  }
+}

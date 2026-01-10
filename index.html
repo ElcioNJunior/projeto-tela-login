@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="estilos/style.css" />
+    <link rel="stylesheet" href="estilos/telas-grandes.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <main>
+      <section class="section-class">
+        <form class="formulario" action="cadastro.php" method="post">
+          <h1>Login</h1>
+          <p>seja bem vindo(a) novamente!</p>
+          <div class="campo">
+            <label for="imail"></label>
+            <input
+              type="email"
+              name="mail"
+              id="imail"
+              placeholder="Email"
+              required
+            />
+          </div>
+          <div class="campo">
+            <label for="ipass"></label>
+            <input
+              type="password"
+              name="pass"
+              id="ipass"
+              placeholder="Senha
+            "
+              minlength="10"
+              required
+            />
+          </div>
+          <div class="campo-checkbox">
+            <input type="checkbox" id="lembrar" name="lembrar" />
+            <label for="lembrar">Lembrar de mim</label>
+          </div>
+          <input class="btn" type="submit" value="Entrar" />
+          <p class="footer">Não tem uma conta?<a href="#"> Registre-se</a></p>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
